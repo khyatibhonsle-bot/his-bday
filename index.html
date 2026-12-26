@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Mr. Sadu 🎂</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="stars"></div>
+  <canvas id="confetti"></canvas>
+
+  <button id="musicBtn" class="music-btn" onclick="toggleMusic()">🎵</button>
+  <audio id="music" src="assets/music.mp3" loop></audio>
+
+  <div class="progress">
+    <div id="progressBar"></div>
+  </div>
+
+  <main>
+
+    <!-- PAGE 1: WELCOME -->
+    <section class="page active">
+      <div class="big-emoji bounce">🎈🎂🎈</div>
+      <p class="small-title">⚠️ IMPORTANT ANNOUNCEMENT ⚠️</p>
+      <h1>Attention, Earthlings!</h1>
+      <p>Please stop whatever you're doing.</p>
+      <p>A very important person was born on this day.</p>
+      <h2>Yes, YOU, Mr. Shreyansh!</h2>
+      <p>Your birthday headquarters has been activated.</p>
+      <button onclick="nextPage()">Enter the birthday universe ✨</button>
+    </section>
+
+    <!-- PAGE 2: MAKE A WISH -->
+    <section class="page">
+      <h1>Make a Wish 🌟</h1>
+      <p>Close your eyes and make a wish.</p>
+      <p>That one wish you've been secretly carrying
+      in your heart. The universe is listening.</p>
+
+      <div class="cake">
+        <div class="candles">
+          <span class="candle"><i class="flame"></i></span>
+          <span class="candle"><i class="flame"></i></span>
+          <span class="candle"><i class="flame"></i></span>
+        </div>
+        <div class="icing"></div>
+        <div class="cake-body">🎂</div>
+      </div>
+
+      <button id="blowBtn" onclick="blowCandles()">Blow the candles 🕯️</button>
+      <p id="wishResult" class="hidden">
+        Wish delivered! Let's hope the universe
+        doesn't leave you on seen. 😂
+      </p>
+      <button id="wishNext" class="hidden" onclick="nextPage()">Continue →</button>
+    </section>
+
+    <!-- PAGE 3: CAKE CUTTING -->
+    <section class="page">
+      <h1>It's Cake Time! 🍰</h1>
+      <p>Ladies and gentlemen, our birthday boy
+      has successfully survived another year!</p>
+      <div id="wholeCake" class="big-emoji">🎂</div>
+      <button id="cutBtn" onclick="cutCake()">Cut the cake 🔪</button>
+      <div id="cakeResult" class="hidden">
+        <div class="big-emoji">🍰</div>
+        <h2>Congratulations!</h2>
+        <p>One year older. Wiser? Debatable.</p>
+        <p>Virtual cake only. Real cake ke liye
+        party deni padegi! 😂</p>
+        <button onclick="nextPage()">Next surprise 🎁</button>
+      </div>
+    </section>
+
+    <!-- PAGE 4: SURPRISE GIFT -->
+    <section class="page">
+      <h1>A Special Delivery! 🎁</h1>
+      <p>No return. No exchange. No warranty.</p>
+      <p>But packed with an unreasonable amount of effort.</p>
+      <div id="gift" class="big-emoji bounce">🎁</div>
+      <button id="giftBtn" onclick="openGift()">Unwrap your gift</button>
+
+      <div id="certificate" class="hidden certificate">
+        <p>DEPARTMENT OF BIRTHDAY AFFAIRS</p>
+        <h2>Official Birthday Boy Certificate</h2>
+        <p>This prestigious certificate is awarded to</p>
+        <h1>SHREYANSH</h1>
+        <h2>Certified SADU 😤</h2>
+        <p>For outstanding achievements in being a
+        professional Sadu, maintaining a serious face
+        and replying "hmm" to entire paragraphs.</p>
+        <p>Validity: Lifetime</p>
+        <p>Appeal rejected.</p>
+        <button onclick="nextPage()">Continue →</button>
+      </div>
+    </section>
+
+    <!-- PAGE 5: HEARTFELT WISH -->
+    <section class="page">
+      <div class="letter">
+        <h1>A birthday wish from my heart 🤍</h1>
+        <p>Happy Birthday, Shreyansh!❤️🫂</p>
+
+        <p>If I could give you one thing on your birthday,
+        it would be the ability to see yourself through
+        the eyes of someone who genuinely cares about you.
+        Maybe then you'd understand how special you are
+        and how much your presence has meant to me.</p>
+
+        <p>On this day, I have so many wishes for you,
+        but the most important one is that you find genuine
+        happiness. The kind that makes you laugh until
+        your stomach hurts, sleep peacefully at night
+        and wake up looking forward to tomorrow.</p>
+
+        <p>I wish I could collect all your worries,
+        fold them into little pieces of paper and throw
+        them far away, leaving you with nothing but
+        beautiful moments.</p>
+
+        <p>Thank you for every little thing you've done
+        for me. For listening to my endless nonsense,
+        understanding my silences, encouraging me when
+        I doubted myself and making ordinary days feel
+        memorable.</p>
+
+        <p>I may not say it often enough, but I'm
+        incredibly grateful that our paths crossed.
+        Knowing you has been one of the most meaningful
+        parts of my life.</p>
+
+        <p>Today, I pray to God that He blesses you with
+        good health, a peaceful heart, success in
+        everything you pursue and a long, beautiful life.
+        May every dream you've been working towards
+        come true, and may life surprise you with
+        happiness beyond what you've imagined.</p>
+
+        <p>And if there are days when the world feels
+        too heavy, I hope you remember that you don't
+        have to carry everything alone.</p>
+
+        <p>You deserve to be celebrated, not just today,
+        but on all the ordinary days too.</p>
+
+        <p>Happy Birthday, birthday boy. Thank you for
+        being you.</p>
+
+        <p>May your smile always have a thousand
+        reasons to stay. 🫶🏻😊🫂</p>
+      </div>
+      <button onclick="nextPage()">There's more? 👀</button>
+    </section>
+
+    <!-- PAGE 7: TEDDY -->
+    <section class="page">
+      <h1>Meet Your Birthday Assistant</h1>
+      <div class="big-emoji bounce">🐻</div>
+      <div class="speech">
+        <p>Hello, Mr. Sadu! 🐻</p>
+        <p>I'm your official birthday assistant.</p>
+        <p>I've been hired to make sure you smile today.</p>
+        <p>My salary is two cookies per hour.</p>
+        <p>Unfortunately, my employer hasn't paid me yet.</p>
+      </div>
+      <button onclick="feedTeddy()">Give Teddy a cookie 🍪</button>
+      <p id="teddyReply"></p>
+      <button onclick="nextPage()">Continue →</button>
+    </section>
+
+    <!-- PAGE 8: REASONS -->
+    <section class="page">
+      <h1>11 Reasons You're Special ⭐</h1>
+      <p>Click each star to reveal a reason.</p>
+      <div id="reasonGrid" class="reason-grid"></div>
+      <p id="reasonMessage" class="speech">
+        Choose a star ✨
+      </p>
+      <button onclick="nextPage()">Next surprise →</button>
+    </section>
+
+    <!-- PAGE 10: BREAKING NEWS -->
+    <section class="page">
+      <div class="news-banner">🔴 BREAKING NEWS</div>
+      <h1>Local Boy Celebrates Birthday!</h1>
+      <p>Live from the Birthday News Network.</p>
+      <p>Reports confirm that a mysterious individual
+      named Shreyansh has successfully completed
+      another year on Earth.</p>
+      <p>Authorities have warned citizens to prepare
+      for an increase in demands for birthday treats.</p>
+      <div class="speech">
+        <p><b>Reporter:</b> Sir, how does it feel to be older?</p>
+        <p><b>Birthday boy:</b> Hmm.</p>
+        <p><b>Reporter:</b> Thank you for that deeply
+        informative response.</p>
+      </div>
+      <button onclick="nextPage()">Next →</button>
+    </section>
+
+    <!-- PAGE 11: COUPONS -->
+    <section class="page">
+      <h1>Birthday Coupons 🎟️</h1>
+      <p>Click a coupon to redeem your privilege.</p>
+      <div id="coupons"></div>
+      <p id="couponReply"></p>
+      <button onclick="nextPage()">Continue →</button>
+    </section>
+
+    <!-- PAGE 12: WISH JAR -->
+    <section class="page">
+      <h1>A Jar Full of Wishes 🫙</h1>
+      <div class="big-emoji bounce">🫙✨</div>
+      <p>Pick a little wish whenever you need one.</p>
+      <button onclick="pickWish()">Pick a wish 💌</button>
+      <p id="jarWish" class="speech">Your first wish awaits.</p>
+      <button onclick="nextPage()">Continue →</button>
+    </section>
+
+    <!-- PAGE 14: PRAYER -->
+    <section class="page">
+      <div class="letter">
+        <h1>A Birthday Prayer 🤍</h1>
+        <p>Dear Bhagwan ji,</p>
+        <p>Waise toh main har din aapse uske liye pray
+        karti hoon. Aaj bhi meri aapse bas yahi prarthana
+        hai ki please mere Sadu ko achhi sehat, lambi
+        umr aur bahut saari khushiyan dijiyega.</p>
+
+        <p>Mere Shreyansh ko bahut saari strength dijiye
+        taaki woh apni life mein aane wale saare
+        challenges ko overcome kar sake aur aage badh sake.</p>
+
+        <p>Uski life mein jo bhi problems hain sab door
+        ho jaayein aur woh bahut khush rahe. Uske hisse
+        ke saare dukh mujhe mil jaayein aur uski life
+        mein sirf happiness ho.</p>
+
+        <p>Woh apni life mein bahut grow kare, bahut
+        aage badhe aur apne saare goals achieve kar paaye.</p>
+
+        <p>Shreyansh ko uski mehnat ka hamesha achha
+        result mile.</p>
+
+        <p>Woh apne aaspaas hamesha achhe logon se
+        surrounded ho jo uski care karein aur khush
+        rehne ke reasons dein.</p>
+
+        <p>Shreyansh ko bahut long life jeeni hai,
+        toh please bless him with a long, healthy
+        and meaningful life.</p>
+
+        <p>And above all, please keep that beautiful
+        smile on his face. 😊🧿</p>
+      </div>
+      <button onclick="nextPage()">Continue →</button>
+    </section>
+
+    <!-- PAGE 15: QUIZ -->
+    <section class="page">
+      <h1>Birthday Boy Quiz 🎮</h1>
+      <p>Let's test your knowledge of yourself.</p>
+      <div id="quiz"></div>
+      <p id="quizResult"></p>
+      <button onclick="nextPage()">Final surprise →</button>
+    </section>
+
+    <!-- PAGE 16: GRAND FINALE -->
+    <section class="page">
+      <div class="big-emoji">🎆</div>
+      <h1>The Grand Finale</h1>
+      <p>And just like that, we've reached the end
+      of your birthday adventure.</p>
+      <p>I hope today brought you happiness.</p>
+      <p>I hope you smiled at least once.</p>
+      <p>I hope you felt celebrated, appreciated
+      and valued.</p>
+      <h2>Happy Birthday, Shreyansh! 🎂</h2>
+      <p>Stay happy. Stay healthy. Keep smiling.</p>
+      <p>And please... party dena mat bhoolna. 😂</p>
+      <button onclick="celebrate()">Celebrate! 🎉</button>
+      <button onclick="nextPage()">One last secret 🥚</button>
+    </section>
+
+    <!-- PAGE 17: SECRET -->
+    <section class="page">
+      <div class="big-emoji bounce">💌</div>
+      <h1>You Found the Secret!</h1>
+      <p>Psst... curiosity finally paid off.</p>
+      <p>Of course Mr. Sadu had to explore
+      every single corner.</p>
+      <p>Here's one extra birthday smile,
+      just for you. 🤍</p>
+      <button onclick="celebrate()">One more celebration 🎊</button>
+      <button onclick="restart()">Start again ↻</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
